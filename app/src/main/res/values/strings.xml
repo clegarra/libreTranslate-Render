@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Traducción Bidireccional</string>
+    <string name="hint_input">Escribe tu texto</string>
+    <string name="btn_translate">Traducir</string>
+    <string name="traduciendo">Traduciendo %1$s de %2$s a %3$s...</string>
+</resources>
